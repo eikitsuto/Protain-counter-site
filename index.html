@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>まいにちたんぱく - たんぱく質カウンター</title>
+<meta name="description" content="食べたものをタップするだけで、今日のたんぱく質がわかる。目標まであと何グラムかをひと目で確認できる、iPhone のたんぱく質記録アプリです。">
+<meta property="og:title" content="まいにちたんぱく - たんぱく質カウンター">
+<meta property="og:description" content="食べたものをタップするだけ。目標まであと何グラムかがひと目でわかる、たんぱく質記録アプリ。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/icon.png">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Barlow+Condensed:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/icon.png" alt=""><span class="brand-name">まいにちたんぱく</span></a>
+    <nav class="site-nav">
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <img class="hero-icon" src="images/icon.png" alt="まいにちたんぱく のアイコン">
+        <p class="label mono">PROTEIN COUNTER FOR IPHONE</p>
+        <h1>今日の<em>たんぱく質</em>、<br>あと何グラム？</h1>
+        <p>食べたものをタップするだけ。今日とったたんぱく質と、目標まであと何グラムかが、ひと目でわかります。</p>
+        <!-- 公開後、App Store の URL（https://apps.apple.com/jp/app/id数字）に差し替える -->
+        <a class="store-button" href="#" aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.13 1.74-3.15 1.82-3.2-1-1.45-2.54-1.65-3.08-1.67-1.31-.13-2.56.77-3.22.77-.67 0-1.69-.75-2.78-.73-1.43.02-2.75.83-3.48 2.11-1.49 2.58-.38 6.39 1.06 8.48.71 1.02 1.55 2.17 2.65 2.13 1.07-.04 1.47-.69 2.76-.69 1.28 0 1.65.69 2.77.67 1.15-.02 1.87-1.04 2.57-2.07.81-1.18 1.14-2.33 1.16-2.39-.03-.01-2.21-.85-2.23-3.41zM14.3 6.34c.59-.71.98-1.7.87-2.69-.85.03-1.87.56-2.48 1.27-.54.63-1.02 1.64-.89 2.61.94.07 1.91-.48 2.5-1.19z"/></svg>
+          App Store で近日公開
+        </a>
+        <span class="store-note">iPhone 用・無料</span>
+      </div>
+      <div class="hero-shot">
+        <img class="phone" src="images/screen-home.jpg" alt="今日のたんぱく質 67g と、目標 120g まであと 53g を示す半円のゲージ" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="まいにちたんぱく の特徴">
+    <div class="wrap">
+      <div class="fact"><span class="num">3<small>タップ</small></span><span>食材を選んで、量を決めて、記録。</span></div>
+      <div class="fact"><span class="num">18<small>品</small></span><span>よく食べる食材を、はじめから登録ずみ。</span></div>
+      <div class="fact"><span class="num">0<small>円</small></span><span>すべての機能を、無料で。</span></div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <p class="label mono">01 · 記録</p>
+          <h2>タップするだけで、<br>記録できる。</h2>
+          <p>鶏むね肉、卵、ささみ、ヨーグルト。よく食べる食材が、肉・魚・卵・大豆・乳製品などの種類ごとに並びます。</p>
+          <p>最近の記録からワンタップで追加したり、パッケージの栄養成分表示を見ながら手入力したりもできます。</p>
+        </div>
+        <div class="feature-shot">
+          <img class="phone" src="images/screen-record.jpg" alt="肉・魚・卵・乳製品などの食材が並ぶ記録の画面" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="label mono">02 · 計算</p>
+          <h2>量を入れれば、<br>あとは計算。</h2>
+          <p>食べた量を選ぶだけで、たんぱく質のグラム数を自動で計算します。卵は「個」、納豆は「パック」など、数えやすい単位で入力できます。</p>
+          <p>前回と同じ量は、すぐに選べるように並びます。</p>
+        </div>
+        <div class="feature-shot">
+          <img class="phone" src="images/screen-amount.jpg" alt="鶏むね肉 150g でたんぱく質 35g と計算された画面" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="label mono">03 · これまでの記録</p>
+          <h2>続いているか、<br>ひと目でわかる。</h2>
+          <p>1 か月の記録が、カレンダーに色の濃さで並びます。目標を達成した日、半分を超えた日がひと目でわかります。</p>
+          <p>日付をタップすれば、その日に食べたものをふりかえれます。</p>
+        </div>
+        <div class="feature-shot">
+          <img class="phone" src="images/screen-history.jpg" alt="日ごとのたんぱく質の量が並ぶカレンダーと、日別の一覧" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="label mono">04 · 目標</p>
+          <h2>自分に合った<br>目標から始める。</h2>
+          <p>1 日の目標は、体重と運動量から計算できます。「ふつう」「運動する」「筋トレ中」から選ぶだけ。</p>
+          <p>1 日の区切りの時間も変えられるので、夜おそくに食べた分も、その日の記録として数えられます。</p>
+        </div>
+        <div class="feature-shot">
+          <img class="phone" src="images/screen-goal.jpg" alt="体重と運動量から 1 日のたんぱく質の目標を決める画面" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <p class="label mono">05 · 食材</p>
+          <h2>食品成分表の<br>値で計算。</h2>
+          <p>はじめから入っている食材の値は、文部科学省「日本食品標準成分表（八訂）増補 2023 年」にもとづいています。</p>
+          <p>いつも食べるプロテインやサラダチキンなど、自分の食材も登録できます。記録の画面に並べる食材も、自由に入れかえられます。</p>
+        </div>
+        <div class="feature-shot">
+          <img class="phone" src="images/screen-foods.jpg" alt="記録の画面に並べる食材と、100g あたりのたんぱく質の一覧" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="themes">
+    <div class="wrap">
+      <p class="label mono">06 · 配色</p>
+      <h2>ライト、ダーク、ティント。</h2>
+      <p class="lead">iPhone の設定に合わせて切りかわるほか、好きな見た目に固定することもできます。ティントは、ホーム画面のティントアイコンにそろえた白黒の配色です。</p>
+      <div class="theme-row">
+        <figure>
+          <img class="phone" src="images/screen-home.jpg" alt="ライトの配色" loading="lazy">
+          <figcaption>ライト</figcaption>
+        </figure>
+        <figure>
+          <img class="phone" src="images/screen-dark.jpg" alt="ダークの配色" loading="lazy">
+          <figcaption>ダーク</figcaption>
+        </figure>
+        <figure>
+          <img class="phone" src="images/screen-tinted.jpg" alt="白黒のティントの配色" loading="lazy">
+          <figcaption>ティント</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="free">
+    <div class="wrap">
+      <span class="badge">無料</span>
+      <h2>ぜんぶ、無料で使えます。</h2>
+      <p class="lead">アカウント登録も、月額料金もいりません。</p>
+      <div class="free-grid">
+        <div class="free-item">
+          <h3>登録なしで、すぐ使える</h3>
+          <p>目標を決めたら、その日から記録を始められます。</p>
+        </div>
+        <div class="free-item">
+          <h3>記録は iPhone の中だけ</h3>
+          <p>食べたものの記録を、外部のサーバーに送ることはありません。</p>
+        </div>
+        <div class="free-item">
+          <h3>食材は自由に追加できる</h3>
+          <p>よく食べるものを登録して、記録の画面に並べられます。</p>
+        </div>
+        <div class="free-item">
+          <h3>広告は画面の下だけ</h3>
+          <p>記録の操作をじゃましない位置に、小さなバナー広告を表示します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 まいにちたんぱく</span>
+    <nav>
+      <a href="support.html">サポート</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
